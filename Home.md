@@ -1,5 +1,6 @@
-Wie funzt ein push zum MM Repo?
+How to push to MM Repo?
 
+Fork MM repo and checkout locally. In order to sync you have to sign in and go to 
 Vom MM Repo wird ein Fork erstellt und dieser ausgecheckt. Zum Synchronisieren muss ein Sync Fork (online) und dann ein Pull (lokal)
 gemacht werden.
 
